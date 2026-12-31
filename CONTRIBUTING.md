@@ -4,6 +4,11 @@ This guide applies to every CapitalCurve repository that does not have a CONTRIB
 
 ## How changes land
 
+Use one pull request per outcome. Check for an existing branch first and include related tests and docs with the fix.
+Keep independent releases separate. Validate locally, then push once per review round. Check the exact commit before
+retrying CI; preserve running and passing jobs and retry only failed jobs after diagnosis. Stop on billing errors.
+Never bypass required checks, independent review or release gates to save minutes.
+
 Every change reaches the default branch through a pull request. The pull request must pass the Lint check before it
 can merge. Lint checks only the lines a pull request adds or changes, so existing code never blocks a merge.
 
